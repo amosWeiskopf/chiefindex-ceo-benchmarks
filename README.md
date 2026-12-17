@@ -29,7 +29,8 @@ Primary-SEC-filing empirical benchmark tables measuring public-company CEO leade
 - Empirical leadership event base rates: [https://chiefindex.com/research/base-rates](https://chiefindex.com/research/base-rates)
 - Live Say vs Do CEO claim audit index (`760+` claims): [https://chiefindex.com/say-vs-do](https://chiefindex.com/say-vs-do)
 - Live Form 8-K CEO succession watch: [https://chiefindex.com/succession-watch](https://chiefindex.com/succession-watch)
-- Full 37,784-tenure companion panel: [https://github.com/amosWeiskopf/chiefindex-open-panel](https://github.com/amosWeiskopf/chiefindex-open-panel) (`DOI 10.5281/zenodo.24875417`)
+- Free embeddable live CEO scorecard iframe widget (no API key or login): [https://chiefindex.com/tools/ceo-scorecard-embed/](https://chiefindex.com/tools/ceo-scorecard-embed/)
+- Full 37,784-tenure companion panel: [https://github.com/amosWeiskopf/chiefindex-open-panel](https://github.com/amosWeiskopf/chiefindex-open-panel) (`DOI 10.5281/zenodo.24875417`, `DOI 10.7910/DVN/IXAFRL`)
 - Bulk CSV exports, Form 8-K alerts, Recruiter Pro, Executive Dossiers, and Institutional API plans: [https://chiefindex.com/pricing](https://chiefindex.com/pricing)
 
 ## Included Tables (`v2026.1`)
@@ -74,3 +75,4 @@ Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribu
 - Kaggle public dataset: [kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026](https://www.kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026)
 - Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks](https://huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks)
 - Wikidata entity: [Q142689320](https://www.wikidata.org/wiki/Q142689320)
+- LibHunt open-source index: [libhunt.com/r/chiefindex-ceo-benchmarks](https://www.libhunt.com/r/chiefindex-ceo-benchmarks)
