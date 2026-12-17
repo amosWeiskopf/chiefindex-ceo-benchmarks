@@ -69,6 +69,8 @@ Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribu
 ## Archival Mirrors and Persistent Identifiers
 
 - Zenodo archival DOI (CC BY 4.0): [10.5281/zenodo.25333744](https://doi.org/10.5281/zenodo.25333744)
+- Figshare archival DOI (CC BY 4.0): [10.6084/m9.figshare.35362396](https://doi.org/10.6084/m9.figshare.35362396)
+- Harvard Dataverse DOI (submitted for curation review): [10.7910/DVN/F4QLQM](https://doi.org/10.7910/DVN/F4QLQM)
 - Kaggle public dataset: [kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026](https://www.kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026)
 - Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks](https://huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks)
 - Wikidata entity: [Q142689320](https://www.wikidata.org/wiki/Q142689320)
