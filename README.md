@@ -65,3 +65,10 @@ Primary-SEC-filing empirical benchmark tables measuring public-company CEO leade
 ## License
 
 Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribution to Chief Index, `https://chiefindex.com/research`). Starter code (`starter_benchmarks.py`) is licensed under the **MIT License**.
+
+## Archival Mirrors and Persistent Identifiers
+
+- Zenodo archival DOI (CC BY 4.0): [10.5281/zenodo.25333744](https://doi.org/10.5281/zenodo.25333744)
+- Kaggle public dataset: [kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026](https://www.kaggle.com/datasets/weiskopf/chief-index-sec-ceo-benchmarks-2026)
+- Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks](https://huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks)
+- Wikidata entity: [Q142689320](https://www.wikidata.org/wiki/Q142689320)
