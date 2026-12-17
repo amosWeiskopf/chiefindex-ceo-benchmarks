@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Chief Index SEC CEO Performance, Succession, and Say-vs-Do Benchmarks (2003 to 2026)"
+message: "If you use these benchmark tables in research, journalism, or quantitative modeling, please cite Chief Index."
+type: dataset
+authors:
+  - family-names: Weiskopf
+    given-names: Amos
+    affiliation: Chief Index
+version: "2026.1"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+url: "https://chiefindex.com/research"
+repository-code: "https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks"
+keywords:
+  - sec-edgar
+  - ceo-turnover
+  - corporate-governance
+  - executive-compensation
+  - roic
+  - quantitative-finance
