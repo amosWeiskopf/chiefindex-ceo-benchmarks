@@ -23,6 +23,8 @@ tags:
 
 Primary-SEC-filing empirical benchmark tables measuring public-company CEO leadership event returns, sector-level turnover and survivorship bias (2003 to 2026), mega-cap founder vs non-founder tenure performance, recent Form 8-K Interim CEO transitions, and audited Say-vs-Do executive claim alignment. Published under **CC BY 4.0** by [Chief Index](https://chiefindex.com).
 
+- **Executed Python Notebook (SEC CEO Tenure vs Shareholder Returns)**: [notebooks/sec_ceo_tenure_vs_shareholder_returns.ipynb](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks/blob/main/notebooks/sec_ceo_tenure_vs_shareholder_returns.ipynb)
+
 ## Canonical Research Hub and Live Access
 
 - Open research portal & methodology: [https://chiefindex.com/research](https://chiefindex.com/research) and [https://chiefindex.com/methodology](https://chiefindex.com/methodology)
