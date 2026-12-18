@@ -19,7 +19,7 @@ tags:
   - public-companies
 ---
 
-# Chief Index SEC CEO Performance, Succession, and Say-vs-Do Benchmarks (v2026.1)
+# Chief Index SEC CEO Performance, Succession, and Say-vs-Do Benchmarks (v2026.2)
 
 Primary-SEC-filing empirical benchmark tables measuring public-company CEO leadership event returns, sector-level turnover and survivorship bias (2003 to 2026), mega-cap founder vs non-founder tenure performance, recent Form 8-K Interim CEO transitions, and audited Say-vs-Do executive claim alignment. Published under **CC BY 4.0** by [Chief Index](https://chiefindex.com).
 
@@ -60,7 +60,7 @@ Primary-SEC-filing empirical benchmark tables measuring public-company CEO leade
   title        = {Chief Index SEC CEO Performance, Succession, and Say-vs-Do Benchmarks (2003 to 2026)},
   year         = 2026,
   publisher    = {Chief Index},
-  version      = {2026.1},
+  version      = {2026.2},
   url          = {https://chiefindex.com/research}
 }
 ```
@@ -78,3 +78,17 @@ Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribu
 - Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks](https://huggingface.co/datasets/amoswskpf/chiefindex-ceo-benchmarks)
 - Wikidata entity: [Q142689320](https://www.wikidata.org/wiki/Q142689320)
 - LibHunt open-source index: [libhunt.com/r/chiefindex-ceo-benchmarks](https://www.libhunt.com/r/chiefindex-ceo-benchmarks)
+
+## 2026 Interim CEO Turnover and Scheduled 2027 Handovers (v2026.2)
+
+- `chiefindex_scheduled_2027_handovers.csv` (`24` scheduled transitions): Upcoming public-company CEO handovers from December 2026 through April 2027 (`$349.3B` combined market cap) with SEC Form 8-K references.
+- `annual_ceo_exits_and_interim_turnover_2006_2026.csv` (`21` annual cohorts): Full-registrant panel of `27,706` SEC CEO exits (`2006 to 2026 YTD`) and interim turnover rates.
+- `gics_sector_interim_ceo_shares_2003_2026.csv` (`11` GICS sectors): Sector-level sitting, historical, and interim CEO shares across `37,784` tenures.
+- Live interim CEO tracker: [chiefindex.com/lists/current-interim-ceos](https://chiefindex.com/lists/current-interim-ceos)
+- Free embeddable CEO scorecard widget (zero login): [chiefindex.com/tools/ceo-scorecard-embed/](https://chiefindex.com/tools/ceo-scorecard-embed/)
+- Kaggle interim CEO dataset: [kaggle.com/datasets/weiskopf/chief-index-2026-interim-ceos-and-ceo-turnover](https://www.kaggle.com/datasets/weiskopf/chief-index-2026-interim-ceos-and-ceo-turnover)
+- Hugging Face interim CEO dataset: [huggingface.co/datasets/amoswskpf/chiefindex-2026-interim-ceo-turnover](https://huggingface.co/datasets/amoswskpf/chiefindex-2026-interim-ceo-turnover)
+- Harvard Dataverse DOI (v2026.2 interim panel): [10.7910/DVN/KPT9NS](https://doi.org/10.7910/DVN/KPT9NS)
+- Mendeley Data DOI (v2026.2 interim panel): [10.17632/zwcyw5z9kr.1](https://doi.org/10.17632/zwcyw5z9kr.1)
+- Zenodo v2026.2 archival DOI: [10.5281/zenodo.25340360](https://doi.org/10.5281/zenodo.25340360)
+- Mendeley Data DOI (v2026.1 benchmarks, published): [10.17632/npb26prt4x.1](https://doi.org/10.17632/npb26prt4x.1)
