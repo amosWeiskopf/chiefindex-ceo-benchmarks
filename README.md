@@ -92,3 +92,7 @@ Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribu
 - Mendeley Data DOI (v2026.2 interim panel): [10.17632/zwcyw5z9kr.1](https://doi.org/10.17632/zwcyw5z9kr.1)
 - Zenodo v2026.2 archival DOI: [10.5281/zenodo.25340360](https://doi.org/10.5281/zenodo.25340360)
 - Mendeley Data DOI (v2026.1 benchmarks, published): [10.17632/npb26prt4x.1](https://doi.org/10.17632/npb26prt4x.1)
+- Executed Python notebook (2026 interim CEOs and scheduled 2027 handovers): [notebooks/sec_2026_interim_ceos_and_2027_handovers.ipynb](notebooks/sec_2026_interim_ceos_and_2027_handovers.ipynb)
+- Zenodo standalone interim CEO DOI (v2026.1): [10.5281/zenodo.25364282](https://doi.org/10.5281/zenodo.25364282)
+- EUDAT B2SHARE DOI: [10.23728/b2share.r21g5-vs017](https://doi.org/10.23728/b2share.r21g5-vs017)
+- Wikidata entity: [Q142736291](https://www.wikidata.org/wiki/Q142736291)
