@@ -96,3 +96,12 @@ Data files (`*.csv`) and documentation are licensed under **CC BY 4.0** (attribu
 - Zenodo standalone interim CEO DOI (v2026.1): [10.5281/zenodo.25364282](https://doi.org/10.5281/zenodo.25364282)
 - EUDAT B2SHARE DOI: [10.23728/b2share.r21g5-vs017](https://doi.org/10.23728/b2share.r21g5-vs017)
 - Wikidata entity: [Q142736291](https://www.wikidata.org/wiki/Q142736291)
+
+## Live Statistics Hub and Executed Notebooks (Updated December 2026)
+
+- Full public-company CEO and leadership statistics hub (24 empirical series, CSV/PNG exports): https://chiefindex.com/statistics
+- Live public-company interim CEO tracker (SEC Form 8-K Item 5.02): https://chiefindex.com/lists/current-interim-ceos
+- Free embeddable CEO scorecard widget (zero login): https://chiefindex.com/tools/ceo-scorecard-embed/
+- Executed Kaggle Notebook (2026 Interim CEOs and Scheduled 2027 Handovers, Apache 2.0): https://www.kaggle.com/code/weiskopf/sec-2026-interim-ceos-and-2027-handovers
+- Permanent Zenodo DOI (2026 Interim CEOs and Handovers): https://doi.org/10.5281/zenodo.25364282
+- Institutional pricing ($49 board dossiers, $99/mo 8-K alerts, $299/mo Recruiter Pro CSV): https://chiefindex.com/pricing
